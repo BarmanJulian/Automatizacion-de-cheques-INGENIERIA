@@ -2,6 +2,44 @@
 
 Sistema que permite registrar cheques mediante una fotografía, extraer sus datos automáticamente con inteligencia artificial (Google Gemini Vision), almacenarlos en una base de datos PostgreSQL y visualizarlos en un dashboard web en tiempo real.
 
+
+## Descripción del producto
+
+Sistema Inteligente de Recepción, Clasificación y Gestión de Cheques es una solución web que automatiza el registro y procesamiento de cheques mediante inteligencia artificial. A partir de una fotografía, el sistema extrae automáticamente la información relevante del cheque, la almacena en una base de datos PostgreSQL y la presenta en un dashboard en tiempo real para su seguimiento y gestión.
+
+La solución integra tecnologías de OCR e inteligencia artificial con herramientas de automatización, permitiendo reducir tareas manuales, minimizar errores y mejorar la eficiencia operativa en empresas y organizaciones que trabajan con cheques.
+
+---
+
+## Problema que resuelve
+
+La gestión manual de cheques requiere tiempo, esfuerzo y una constante verificación de datos. Este proceso suele generar errores humanos, demoras administrativas y dificultades para controlar estados, vencimientos e historial de movimientos.
+
+El sistema automatiza la captura, clasificación y almacenamiento de información, permitiendo obtener datos precisos en segundos, optimizar los procesos administrativos y mejorar la toma de decisiones.
+
+---
+
+## Roadmap Futuro
+
+### Corto plazo
+- Implementar autenticación de usuarios y gestión de roles.
+- Mejorar las validaciones automáticas de datos extraídos por IA.
+- Incorporar filtros avanzados y búsqueda inteligente en el dashboard.
+- Generar reportes básicos en PDF y Excel.
+
+### Mediano plazo
+- Integración con sistemas contables y ERP.
+- Envío de notificaciones por correo electrónico y WhatsApp.
+- Panel de estadísticas y métricas avanzadas.
+- Gestión documental asociada a cada cheque.
+
+### Largo plazo
+- Desarrollo de aplicación móvil para Android e iOS.
+- Implementación de modelos de IA especializados en documentos financieros.
+- Integración con múltiples entidades bancarias.
+- Detección avanzada de inconsistencias y posibles fraudes.
+- Incorporación de análisis predictivo para la gestión financiera.
+
 ## Arquitectura del sistema
 
 ```
@@ -127,6 +165,11 @@ La automatización completa corre en **n8n** (plataforma de workflows), que cone
 - Responsables financieros
 - Personal de caja o recepción de pagos
 
-## Autor
+  
 
+## Autor
+Barman Julian - Cisneros Jose
 Proyecto académico de Ingeniería — Automatización con IA.
+
+
+
