@@ -1,6 +1,20 @@
 # Sistema Inteligente de Recepción, Clasificación y Gestión de Cheques
 
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=flat&logo=neon&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
 Sistema que permite registrar cheques mediante una fotografía, extraer sus datos automáticamente con inteligencia artificial (Google Gemini Vision), almacenarlos en una base de datos PostgreSQL y visualizarlos en un dashboard web en tiempo real.
+
+## Capturas
+
+Dashboard y gestión conectados a la API de n8n (capturas con datos de ejemplo).
+
+| Dashboard | Gestión |
+|---|---|
+| ![Dashboard](docs/cheques-dashboard.jpg) | ![Gestión](docs/cheques-gestion.jpg) |
 
 ## Arquitectura del sistema
 
@@ -129,4 +143,6 @@ La automatización completa corre en **n8n** (plataforma de workflows), que cone
 
 ## Autor
 
-Proyecto académico de Ingeniería — Automatización con IA.
+**Julian Barman** · JN Desarrollo de Software · [GitHub](https://github.com/BarmanJulian)
+
+Proyecto académico de Ingeniería de Software: automatización de procesos con IA.
